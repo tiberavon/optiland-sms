@@ -82,6 +82,7 @@ def test_the_surface_is_smooth_at_the_rim_and_beyond_it():
     assert abs((z[2] - z[1]) - (z[1] - z[0])) < 1e-12
 
 
+@pytest.mark.validation
 def test_a_trace_takes_e1s_rays_to_r2():
     y = np.asarray(rr.landings(rr.build(), rr.e1_fan()))
     assert np.isfinite(y).all()

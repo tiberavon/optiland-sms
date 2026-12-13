@@ -24,6 +24,7 @@ from optiland_sms.meridian import read_meridian
 from tests.rr_system import PROFILE
 
 
+@pytest.mark.validation
 def test_both_faces_run_from_the_axis_to_the_rim_with_the_curves_own_vertex():
     for label in ("N", "X"):
         m = read_meridian(PROFILE, label, reverse=True)
