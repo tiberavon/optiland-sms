@@ -59,7 +59,7 @@ from typing import Any, Dict, List, Sequence, Tuple, Union
 
 # Spline spans exist from schema 1.2. Later versions add fields this reader
 # does not use (sources, rayfiles, aspheres, fit records).
-KNOWN_SCHEMAS = ("1.2", "1.3", "1.4", "1.5")
+KNOWN_SCHEMAS = ("1.2", "1.3", "1.4", "1.5", "1.6")
 
 # How close to the axis a span's end must be, relative to the span's size.
 AXIS_TOL = 1e-9
